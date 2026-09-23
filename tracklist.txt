@@ -1,0 +1,388 @@
+Album                                                    Composer                        Disc  Track  Title
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     1      Behold the Sultan
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     4      Golden Shores
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     5      Grandiose Magnificence
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     7      Monay Counters (Variation)
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     8      Monay Counters
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     11     Ora et Labora
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     13     Our Honoured Guests
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     14     Sands of Dreams
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     18     When Cultures Meet (Variation)
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     19     When Cultures Meet
+Anno 1404 Soundtrack                                     Dynamedion                      -     21     A care in the World
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     25     Crowned King
+Anno 1404 Soundtrack                                     Dynamedion                      -     26     Crowned King (Variation)
+Anno 1404 Soundtrack                                     Dynamedion                      -     31     Festival Orient
+Anno 1404 Soundtrack                                     Markus Schmidt                  -     32     Fields of Excavation
+Anno 1404 Soundtrack                                     Alexander Röder                 -     34     Glittering Waters (Variation)
+Anno 1404 Soundtrack                                     Alexander Röder                 -     35     Kingdom Come
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     40     Ora et Labora (Variation)
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     41     Our Daily Bread
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     42     Our Daily Bread (Variation)
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     43     Our Honoured Guests (Variation)
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     46     Salt of Earth
+Anno 1404 Soundtrack                                     Dynamedion                      -     47     Salt of Earth (Variation)
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     48     Sands of Dreams (Variation)
+Anno 1404 Soundtrack                                     Dynamedion                      -     49     The Orient Sun
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     50     The Orient Sun (Variation)
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     51     The Outpost (Variation)
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     52     The Pilgrim
+Anno 1404 Soundtrack                                     Alexander Röder                 -     56     Vast and Quiet
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     59     When Cultures Meet Solo (Variation)
+Anno 1404 Soundtrack                                     Tilman Sillescu                 -     60     Without a care in the World
+Arcania Soundtrack                                       Tilman Sillescu                 -     1      Main Theme
+Arcania Soundtrack                                       Alexander Röder                 -     3      The Hills of Stewark
+Arcania Soundtrack                                       Tilman Sillescu                 -     4      In the Village
+Arcania Soundtrack                                       Tilman Sillescu                 -     5      In the Woods
+Arcania Soundtrack                                       Tilman Sillescu                 -     6       A Storm is Coming
+Arcania Soundtrack                                       Tilman Sillescu                 -     8      Stewark City Theme
+Arcania Soundtrack                                       Tilman Sillescu                 -     14     Zyras Theme
+Arcania Soundtrack                                       Tilman Sillescu                 -     17     The Tavern
+Arcania Soundtrack                                       Tilman Sillescu                 -     22     Xardas Tower
+Bastion: Original Soundtrack                             Darren Korb                     -     2      A Proper Story
+Bastion: Original Soundtrack                             Darren Korb                     -     3      In Case Of Trouble
+Bastion: Original Soundtrack                             Darren Korb                     -     13     Spike In A Rail
+Battle for Wesnoth Soundtrack                            Mattias Westlund                1     1      Over the Northern Mountains
+Battle for Wesnoth Soundtrack                            Mattias Westlund                1     10     Return to Wesnoth
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     1      Bord Bank Arcade Load Stream
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     2      Bord Bridge Arcade Load Stream
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     9      Bord Ranch Arcade Load Stream
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     34     Borderland Stream 0000005e
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     68     Borderland Stream 00000047
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     70     Borderland Stream 00000051
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     78     Borderland Stream 00000059
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     79     Borderland Stream 00000060
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     80     Borderland Stream 00000061
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     90     Menu Stream 00000001
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     92     Menu Stream 00000005
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     95     Wild Steam Arcade Load Stream
+Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     100    Wilderness Stream 0000003b
+Gothic 2 Soundtrack                                      Kai Rosenkranz                  -     15     Returning Home
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     4      Vista Point
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     12     Slaves
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     14     Vanguard Theme
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     15     Myrtana Explore
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     17     Northmar Explore
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     19     Vista Point Reprise
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     21     Welcome To Varant
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     23     Sad Strings
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     24     The End
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     25     Star City
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     26     In my Dreams
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     31     Gothic 1 Theme
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     32     Gothic 2 Theme
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     33     Idyllic
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     39     Myrtana at Night
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     43     Silden
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     44     Trelis at Night
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     45     Faring
+Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     46     Highlands
+Gothic Soundtrack                                        Kai Rosenkranz                  -     2      The Old Camp
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     8      Stirrings
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     12     As the Heart Wills
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     14     Kingdom of Wind
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     16     A Prayer for the Sacred Capital
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     18     Beyond the Scorching Desert
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     20     An Oath, My Friend!
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     21     Such Cruel Fate
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     22     Retreat
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     23     Courage and Hope
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     27     War Council
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     28     Song of Ice and Snow
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     30     For the Old Heroes
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     33     Knights of Wind
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     34     Little Breather
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     35     Not Short on Effort
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     37     Soaring Wings of Truth
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     43     Truth or Illusion
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     47     Sword of Mana's Finishing Strike
+Heroes of Mana Soundtrack                                Yoko Shimomura                  -     48     Journey Into Darkness
+Heroes of Might and Magic III Soundtrack                 Paul Anthony Romero & Rob King  -     -      Rampart Theme
+Heroes of Might and Magic III Soundtrack                 Paul Anthony Romero & Rob King  -     -      Stronghold Theme
+Heroes of Might and Magic II Soundtrack                  Paul Anthony Romero & Rob King  -     -      Grass Theme (Variation)
+Heroes of Might and Magic II Soundtrack                  Paul Anthony Romero & Rob King  -     -      Ocean Theme
+Heroes of Might and Magic II Soundtrack                  Paul Anthony Romero & Rob King  -     -      Town - Barbarian (expansion)
+Heroes of Might and Magic II Soundtrack                  Paul Anthony Romero & Rob King  -     -      Town - Knight (Expansion)
+Heroes of Might and Magic II Soundtrack                  Paul Anthony Romero & Rob King  -     -      Town - Sorceress
+Heroes of Might and Magic II Soundtrack                  Paul Anthony Romero & Rob King  -     -      Town - Sorceress (Expansion)
+Heroes of Might and Magic II Soundtrack                  Paul Anthony Romero & Rob King  -     -      Town - Warlock
+Heroes of Might and Magic II Soundtrack                  Paul Anthony Romero & Rob King  -     -      Town - Wizard (expansion)
+Heroes of Might and Magic II Soundtrack                  Paul Anthony Romero & Rob King  -     18     Grass Theme
+Heroes of Might and Magic IV Soundtrack                  Paul Anthony Romero & Rob King  -     -      Castle Stronghold
+Heroes of Might and Magic IV Soundtrack                  Paul Anthony Romero & Rob King  -     -      Necropolis
+Heroes of Might and Magic IV Soundtrack                  Paul Anthony Romero & Rob King  -     -      The Academy of Honor
+Heroes of Might and Magic IV Soundtrack                  Paul Anthony Romero & Rob King  -     21     Terrain - Water
+Heroes of Might and Magic V: Hammers of Fate Soundtrack  Paul Anthony Romero & Rob King  -     -      Freyda
+Heroes of Might and Magic V: Hammers of Fate Soundtrack  Paul Anthony Romero & Rob King  -     -      Haven
+Heroes of Might and Magic V: Hammers of Fate Soundtrack  Paul Anthony Romero & Rob King  -     -      Renegade
+Heroes of Might and Magic V: Hammers of Fate Soundtrack  Paul Anthony Romero & Rob King  -     -      Rolf
+Heroes of Might and Magic V: Hammers of Fate Soundtrack  Paul Anthony Romero & Rob King  -     -      Shadwyn Ylaya
+Heroes of Might and Magic V Soundtrack                   Paul Anthony Romero & Rob King  -     -      Academy City Theme
+Heroes of Might and Magic V Soundtrack                   Paul Anthony Romero & Rob King  -     -      Credits
+Heroes of Might and Magic V Soundtrack                   Paul Anthony Romero & Rob King  -     -      Grass
+Heroes of Might and Magic V Soundtrack                   Paul Anthony Romero & Rob King  -     -      Haven City Theme
+Heroes of Might and Magic V Soundtrack                   Paul Anthony Romero & Rob King  -     -      Main Menu
+Heroes of Might and Magic V Soundtrack                   Paul Anthony Romero & Rob King  -     -      Sylvan City Theme
+Horizon Zero Dawn Soundtrack                             The Flight                      -     9      Years of Training
+Horizon Zero Dawn Soundtrack                             Joris de Man                    -     11     The Proving
+Horizon Zero Dawn Soundtrack                             Joris de Man                    -     12     A Boon (Shortened)
+Horizon Zero Dawn Soundtrack                             Joris de Man                    -     25     Prologue (Early Sketch Style)
+Horizon Zero Dawn Soundtrack                             Joris de Man                    -     44     City On The Mesa
+Horizon Zero Dawn Soundtrack                             The Flight                      -     46     Beads Fallen On Bronze
+Horizon Zero Dawn Soundtrack                             The Flight                      -     50     Across the Daybrink
+Horizon Zero Dawn Soundtrack                             The Flight                      -     53     Your Hand of Sun and Jewels (Carja Traditional)
+Horizon Zero Dawn Soundtrack                             The Flight                      -     55     Iron Pendulum Solo
+Horizon Zero Dawn Soundtrack                             The Flight                      -     56     Braumdrum Solo
+Kessen III Soundtrack                                    Reijiro Koroku                  -     1      Scene Setting - Normal
+Kessen III Soundtrack                                    Reijiro Koroku                  -     2      Scene Setting - Major Battle
+Kessen III Soundtrack                                    Reijiro Koroku                  -     3      Planning - Aspiration
+Kessen III Soundtrack                                    Reijiro Koroku                  -     4      Planning - Hero's Vision
+Kessen III Soundtrack                                    Reijiro Koroku                  -     5      Planning - Must Win
+Kessen III Soundtrack                                    Reijiro Koroku                  -     6      Planning - Normal
+Kessen III Soundtrack                                    Reijiro Koroku                  -     7      Battle - Oda Army
+Kessen III Soundtrack                                    Reijiro Koroku                  -     8      Battle - Takeda Army
+Kessen III Soundtrack                                    Reijiro Koroku                  -     9      Battle - Akechi⧸Ashikaga Armies
+Kessen III Soundtrack                                    Reijiro Koroku                  -     10     Battle - Azai⧸Asakura Armies
+Kessen III Soundtrack                                    Reijiro Koroku                  -     11     Battle - Showdown
+Kessen III Soundtrack                                    Reijiro Koroku                  -     12     Battle - Normal
+Kessen III Soundtrack                                    Reijiro Koroku                  -     14     Battle - Fight for Odani
+Kessen III Soundtrack                                    Reijiro Koroku                  -     15     Post Battle - Victory
+Kessen III Soundtrack                                    Reijiro Koroku                  -     28     Ieyasu's Theme
+Kessen III Soundtrack                                    Reijiro Koroku                  -     31     Jingle - Reinforcements
+Kessen III Soundtrack                                    Reijiro Koroku                  -     32     Jingle - Commencement
+King Arthur: The Role-playing Wargame Soundtrack         Gregory Buttinger               -     -      Battle 1
+King Arthur: The Role-playing Wargame Soundtrack         Gregory Buttinger               -     -      Battle 2
+King Arthur: The Role-playing Wargame Soundtrack         Gregory Buttinger               -     -      Map 2
+King Arthur: The Role-playing Wargame Soundtrack         Gregory Buttinger               -     -      Map 3
+King Arthur: The Role-playing Wargame Soundtrack         Gregory Buttinger               -     -      Map 4
+King Arthur: The Role-playing Wargame Soundtrack         Gregory Buttinger               -     -      Rightful
+King Arthur: The Role-playing Wargame Soundtrack         Gregory Buttinger               -     -      Steadfast 2
+King Arthur: The Role-playing Wargame Soundtrack         Gregory Buttinger               -     -      Winter
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Daisuke Achiwa                  -     -      Battle Contest
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     1      Run For Your Life (TV Size)
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     4      A Boy's Worry
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     5      Future of Dreams (Chorus)
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     7      Welcome to the Magical Workshop
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     8      Defender of Justice Has Come
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     9      Homeroom
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     10     Sunny Day City
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     12     Splendid Force
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     13     High-Five for Victory
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     14     Good Work!
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     15     Result Announcement
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     16     Vayne & Friends
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     17     Whistling Girl
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     18     Welcome to the ＊Fluffy＊ Workshop
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     19     Student Store Missy
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     20     Aerial Party
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Daisuke Achiwa                  1     23     The Menace
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     25     Along the Unknown Path
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     30     Tick! Rhythm of Time
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Daisuke Achiwa                  1     31     Sailbird
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     34     A Friend's Hand
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    1     35     Future of Dreams
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Daisuke Achiwa                  2     3      Grasshopper
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    2     7      Rusted Neigh
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Daisuke Achiwa                  2     9      Torrent Shadows
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    2     11     Where Wisdom Slumbers
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Daisuke Achiwa                  2     14     Repulsion
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Daisuke Achiwa                  2     16     Twilight
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Ken Nakagawa                    2     17     Gained Treasure
+Mana Khemia: Alchemists of Al-Revis Soundtrack           Daisuke Achiwa                  2     31     A Gap into Darkness
+Might and Magic IX Soundtrack                            Paul Anthony Romero & Rob King  -     -      Frosgard
+Might and Magic IX Soundtrack                            Paul Anthony Romero & Rob King  -     -      Sturmford
+Might and Magic IX Soundtrack                            Paul Anthony Romero & Rob King  -     -      Track 4
+Might & Magic: Heroes VII Soundtrack                     Paul Anthony Romero & Rob King  -     -      Plains Theme
+Might & Magic: Heroes VII Soundtrack                     Paul Anthony Romero & Rob King  -     -      Stronghold Theme
+Might & Magic: Heroes VII - Trial by Fire Soundtrack     Paul Anthony Romero & Rob King  -     -      Reveries Of An Optimist
+Might & Magic: Heroes VI Soundtrack                      Paul Anthony Romero & Rob King  -     -      Sanctuary (Variation)
+Might & Magic: Heroes VI Soundtrack                      Paul Anthony Romero & Rob King  -     -      Slava's Theme (Variation)
+Might & Magic: Heroes VI Soundtrack                      Paul Anthony Romero & Rob King  -     -      Theme 1
+Might & Magic: Heroes VI Soundtrack                      Paul Anthony Romero & Rob King  -     -      Theme 2
+Miscellaneous Classics                                   Chuck Berry                     -     -      Johnny B. Goode
+Miscellaneous Classics                                   Krzysztof Daukszewicz           -     1      Broadway
+Miscellaneous Classics                                   Krzysztof Daukszewicz           -     2      Easy Rider
+Miscellaneous Classics                                   Krzysztof Daukszewicz           -     3      Tyle mi zostało
+Miscellaneous Classics                                   Jesper Kyd                      -     4      Race Theme
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Heavenly Fragment Duet
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Heroes Theme Fragment
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Heroic Struggle
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Memory N Nelody Piercy Odell
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Mystery
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Never Winter Nights 2008 Theme
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Piano Solo
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Theme 1
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Theme 12
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Theme 2
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Theme 6
+Miscellaneous Heroes of Might and Magic Melodies         Paul Anthony Romero & Rob King  -     -      Theme 9
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     004    Ambushed by Rhodok
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     008    Armorer
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     012    Coronation
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     020    Escape
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     022    Fight 2
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     024    Fight as Khergit
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     027    Fight as Vaegir
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     028    Fight While Mounted 1
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     035    Lord's Hall Nord
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     037    Lord's Hall Swadian
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     038    Lord's Hall Vaegir
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     042    Mounted Snow Terrain Calm
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     044    Outdoor Beautiful Land
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     046    Retreat
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     049    Tavern 1
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     050    Tavern 2
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     051    Town Khergit
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     053    Town Nord
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     054    Town Rhodok
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     055    Town Swadian
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     056    Town Vaegir
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     057    Tragic Village
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     058    Travel Khergit
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     059    Travel Neutral
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     060    Travel Nord
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     061    Travel Rhodok
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     062    Travel Swadian
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     063    Travel Vaegir
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     064    Uncertain Homestead
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     066    Victorious Neutral 1
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     067    Victorious Neutral 2
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     068    Victorious Neutral 3
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     069    Victorious Swadian
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     070    Victorious Vaegir
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     071    Victorious Vaegir 2
+Mount & Blade: Warband Soundtrack                        Jesse Hopkins                   -     074    Wedding
+Okami Soundtrack                                         Masami Ueda                     -     2      The Beginning
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     7      Issun's Theme
+Okami Soundtrack                                         Masami Ueda                     -     10     Gaze Up at the Sky
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     18     Kamiki Village Reborn
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     19     Mr. Orange Appears
+Okami Soundtrack                                         Masami Ueda                     -     25     Oddly-Shaped Turnip
+Okami Soundtrack                                         Masami Ueda                     -     27     Susano Goes for a Ride
+Okami Soundtrack                                         Masami Ueda                     -     31     Boulder Shmoulder
+Okami Soundtrack                                         Masami Ueda                     -     35     Sleepy's Theme
+Okami Soundtrack                                         Masami Ueda                     -     39     Guardian Sapling Restoration
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     40     Hana Valley Restored
+Okami Soundtrack                                         Masami Ueda                     -     44     Shinshu Field
+Okami Soundtrack                                         Masami Ueda                     -     45     Dojo Entrance
+Okami Soundtrack                                         Masami Ueda                     -     52     Ida Race
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     54     Cherry Blossom Shower
+Okami Soundtrack                                         Masami Ueda                     -     55     Mr. Orange's Flower Dance
+Okami Soundtrack                                         Masami Ueda                     -     59     Mr. Orange Ready to Dance
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     60     The Konohana Shuffle
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     83     Victorious Roar
+Okami Soundtrack                                         Rei Kondo                       -     86     Good News for Kokari
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     88     Canine Warriors Theme
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     91     Chun's Theme
+Okami Soundtrack                                         Masami Ueda                     -     92     Leader of the Sparrow Clan
+Okami Soundtrack                                         Masami Ueda                     -     93     Sparrow Inn
+Okami Soundtrack                                         Rei Kondo                       -     95     Kokari's Dilemma
+Okami Soundtrack                                         Masami Ueda                     -     110    Enter Susano
+Okami Soundtrack                                         Masami Ueda                     -     112    Susano's Real Power
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     118    Kamiki Festival
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     119    Ryoshima Coast
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     126    Merchandise for Sale
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     128    The Gura Shuffle
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     129    Cherry Blossoms in Full Bloom
+Okami Soundtrack                                         Rei Kondo                       -     136    Orca's Theme
+Okami Soundtrack                                         Masami Ueda                     -     138    Grand Reunion
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     140    Fishing Assistance
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     147    Oki's Theme
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     148    Kamui of the Northern Lands
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     154    True Strength
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     155    Brave Warrior Oki
+Okami Soundtrack                                         Hiroshi Yamaguchi               -     168    Reset ~ (＂Thank You＂ Version)
+Okami Soundtrack                                         Rei Kondo                       -     170    Rising Sun
+Okami Soundtrack                                         Masami Ueda                     -     183    Okami Image Song Prototype II
+Robin Hood - The Legend Of Sherwood Soundtrack           Tapio Muley                     -     2      Sherwood
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     1      Earth Warriors
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     2      Earth Warriors Chapter Version
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     3      Littlelip Theater
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     5      Neon City
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     6      Welcome to Broadway!
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     12     Hello, New York!
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     16     Ahab, Take Off!
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     27     Victory is Within My Grasp
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     31     My Dream
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     37     This is Paradise
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     44     Ahab Launch!
+Sakura Wars V: So Long, My Love Soundtrack               Kohei Tanaka                    -     46     Sajiita, Special Virtue!
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     1      Attack of the West
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     4      The Inevitable
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     6      Ebb and Flow
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     9      Genmaicha
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     12     Falling Thunder
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     13     Uncle Samurai
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     14     Matsuri
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     15     The Sun Bird
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     16     The Harvest
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     18     Winter's Last Breath
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     19     The Frozen Pass
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     21     The Forgotten
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     22     Stalemate
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     24     Duty Calls
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     25     Clash of the Katana
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     26     A Change of Heart
+Shogun II: Fall of the Samurai Soundtrack                Jeff van Dyck                   -     27     The Blue Shinano
+Shogun II: Total War (Original Soundtrack)               Jeff van Dyck                   -     2      Beautiful Blade
+Shogun II: Total War (Original Soundtrack)               Jeff van Dyck                   -     9      Shouri
+Shogun II: Total War (Original Soundtrack)               Jeff van Dyck                   -     15     Formation
+Shogun II: Total War (Original Soundtrack)               Jeff van Dyck                   -     17     Autumn Leaves
+Shogun II: Total War (Original Soundtrack)               Jeff van Dyck                   -     19     Ona Hei
+Shogun II: Total War (Original Soundtrack)               Jeff van Dyck                   -     20     Bitter Cold
+Shogun II: Total War (Original Soundtrack)               Jeff van Dyck                   -     22     Battle of Shinobue
+Shogun II: Total War (Original Soundtrack)               Jeff van Dyck                   -     23     Metamorphosis
+Shogun II: Total War (Original Soundtrack)               Jeff van Dyck                   -     24     Taiko Shuffle
+Skyrim Soundtrack                                        Jeremy Soule                    -     2      Awake
+Skyrim Soundtrack                                        Jeremy Soule                    -     3      From Past to Present
+Skyrim Soundtrack                                        Jeremy Soule                    -     4      Unbroken Road
+Skyrim Soundtrack                                        Jeremy Soule                    -     6      The City Gates
+Skyrim Soundtrack                                        Jeremy Soule                    -     13     Distant Horizons
+Skyrim Soundtrack                                        Jeremy Soule                    -     14     Dawn
+Skyrim Soundtrack                                        Jeremy Soule                    -     15     The Jerall Mountains
+Skyrim Soundtrack                                        Jeremy Soule                    -     17     Secunda
+Skyrim Soundtrack                                        Jeremy Soule                    -     19     Frostfall
+Skyrim Soundtrack                                        Jeremy Soule                    -     24     Far Horizons
+Skyrim Soundtrack                                        Jeremy Soule                    -     25     A Winter's Tale
+Skyrim Soundtrack                                        Jeremy Soule                    -     26     The Bannered Mare
+Skyrim Soundtrack                                        Jeremy Soule                    -     33     Tundra
+Skyrim Soundtrack                                        Jeremy Soule                    -     34     Journey's End
+Skyrim Soundtrack                                        Jeremy Soule                    -     36     A Chance Meeting
+Skyrim Soundtrack                                        Jeremy Soule                    -     37     Out of the Cold
+Skyrim Soundtrack                                        Jeremy Soule                    -     38     Around the Fire
+Starcraft II: Wings Of Liberty Soundtrack                Russell Brower                  -     2      Public Enemy
+Starcraft II: Wings Of Liberty Soundtrack                Glenn Stafford                  -     3      Heaven's Devils
+Stronghold Soundtrack                                    Robert Euvino                   -     2      Appy Times
+Stronghold Soundtrack                                    Robert Euvino                   -     3      Castle Jam
+Stronghold Soundtrack                                    Robert Euvino                   -     8      Matt's Jig
+Stronghold Soundtrack                                    Robert Euvino                   -     13     The Maiden
+Stronghold Soundtrack                                    Robert Euvino                   -     14     Under an Old Tree
+Stronghold Soundtrack                                    Robert Euvino                   -     15     Two Mandolins
+The Curse of Monkey Island Soundtrack                    Michael Land                    -     5      Main Titles
+The Curse of Monkey Island Soundtrack                    Michael Land                    -     21     Outside the Voodoo Lady's
+The Curse of Monkey Island Soundtrack                    Michael Land                    -     24     Puerto Pollo
+The Curse of Monkey Island Soundtrack                    Michael Land                    -     28     The Barbery Coast “...where every haircut is an adventure!”
+The Curse of Monkey Island Soundtrack                    Michael Land                    -     38     Captain René Rottingham, the most cunning and well-groomed captain ever to sail the Caribbean
+Wargroove: Double Trouble Soundtrack                     Pete Lepley                     -     1      The Tavern
+Wargroove: Double Trouble Soundtrack                     Pete Lepley                     -     2      The Plan
+Wargroove: Double Trouble Soundtrack                     Pete Lepley                     -     3      Towering Chieftain
+Wargroove: Double Trouble Soundtrack                     Pete Lepley                     -     4      Impish Urchins
+Wargroove: Double Trouble Soundtrack                     Pete Lepley                     -     5      Flashy Fumomancer
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Aurania
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Bounding Joy
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Dancing Crane
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Dashing General
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Encounter Results
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Fisher King
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Fledgling Queen
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Lucent Mage
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Mechanist Prince
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Oaken Sentinel
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Onward
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Opening Groove
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Patchwork Valkyrie
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Peaceful Contemplation
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Reflection
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Revelry
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Theme of Wargroove
+Wargroove Soundtrack                                     Pete Lepley                     -     -      Wild Flower
