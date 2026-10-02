@@ -57,6 +57,12 @@ Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak      
 Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     92     Menu Stream 00000005
 Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     95     Wild Steam Arcade Load Stream
 Call of Juarez: Gunslinger Soundtrack                    Paweł Błaszczak                 -     100    Wilderness Stream 0000003b
+Diorama Break Demo Soundtrack                            Dante Gofar                     -     5      Stroma Village (Indoors)
+Diorama Break Demo Soundtrack                            Dante Gofar                     -     6      The Guard
+Diorama Break Demo Soundtrack                            Dante Gofar                     -     7      Vs. Stroma Guard
+Diorama Break Demo Soundtrack                            Dante Gofar                     -     8      Iris Battle (Planning)
+Diorama Break Demo Soundtrack                            Dante Gofar                     -     9      Iris Battle
+Diorama Break Demo Soundtrack                            Dante Gofar                     -     12     Consequentialism
 Gothic 2 Soundtrack                                      Kai Rosenkranz                  -     15     Returning Home
 Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     4      Vista Point
 Gothic 3 Soundtrack                                      Kai Rosenkranz                  -     12     Slaves
