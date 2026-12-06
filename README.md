@@ -9,7 +9,8 @@ All the tracks have [Replay Gain](https://quodlibet.readthedocs.io/en/latest/gui
 The vast majority of the pieces are in Ogg Opus format, but there are exceptions. For example, some were downloaded directly from the authors in the original format, like [Wesnoth Project](https://github.com/wesnoth/wesnoth/tree/master/data/core/music).
 
 New soundtracks:
-- Mana Khemia: Alchemists of Al-Revis, composed by Ken Nakagawa and Daisuke Achiwa. Very high energy in this one, without becoming childish or out of control.
-- Kessen III by Reijiro Koroku. In the face of powerlessness to things we can't control in life, it tells a story of determination, conviction and deliverance.
+- Trine 1-4: A perfect mix of stimulating and relaxing classical music by Ari Pulkkinen. Despite a disciplined style, every track is unique.
+- Diorama Break Demo: An exciting jazz fusion soundtrack for a very special game. Check out what will become the best video game of all time!
+- Undertale: Unbelievably good mix of electronic music, rock and jazz, amazing both for play and for dancing. Almost all stimulating.
 
 Let me know if you enjoy the playlist. I wish you an upbuilding experience.
